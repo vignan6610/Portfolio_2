@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VIGNAN-DEVELOPER PORTFOLIO</title>
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: rgb(9, 9, 41);
+            color: white
+            
+        }
+        nav{
+            display: flex;
+            justify-content:space-around;
+            align-items: center;
+            height: 30px;
+            background-color: rgb(4, 4, 72);
+
+
+        }
+        nav ul{
+            display: flex;
+            justify-content:center;
+        }
+        nav ul li{
+            list-style: none;
+            margin: 0 23px;
+        }
+        nav ul li a {
+            text-decoration: none;
+            color: white;
+        }
+        nav ul li a:hover {
+            color:rgb(148, 5, 127);
+            font-size: 0.8rem;
+        }    
+        
+        .right{
+          font-size: x-small;  
+        }
+        .firstsection{
+           display: flex;
+           justify-content: space-around;
+           margin: 23px; 
+        }
+        .leftsection{
+            height: 50;
+            width: 50;
+        }
+        .rightsection{
+            background-color: rgb(6, 6, 94);
+            margin: 20;
+            height: 10;
+            width: 10;
+        } 
+        .purple{
+            color: blueviolet;
+        }  
+        .purples{
+            color: blueviolet
+        }
+   
+    </style>
+</head>
+
+<body>
+    <header> 
+        <nav>
+            <div class="left">VIGNANs portfolio</div>
+            <div class="right">
+                <ul>
+                    <li><a href="/">home</a></li>
+                    <li><a href="/">about</a></li>
+                    <li><a href="/">contact me</a></li>
+                    <li><a href="/">services</a></li>
+                    <li><a href="/">projects</a></li> 
+                </ul>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <section class="firstsection">
+            <div class="leftsection">hi, my Name is <span class="purple">VIGNAN</span>
+            <div>iam a web <span class="purples">#developer</span></div>
+            <span id="element"></span></div>
+            <div class="rightsection">
+            <img src="img.png.png" alt="" width="200">
+            </div>
+        </section>
+    </main>
+    <main>
+        <section>
+            <button>subbmit</button>
+        </section>
+    </main>
+    
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+     <!-- Setup and start animation! -->
+  <script>
+    var typed = new Typed('#element', {
+      strings: ['<i>Front</i> end deloper', '&amp; and desiner'],
+      typeSpeed: 50,
+    });
+  </script>
+
+</body>
+</html>

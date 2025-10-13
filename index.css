@@ -1,0 +1,15 @@
+body{
+    margin: 0;
+    padding: 0;
+    background-color:rgb(6, 6, 94);
+    color: #fff;
+}
+header{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 0px 0px;
+}
+nav{
+    display: flex;
+}
